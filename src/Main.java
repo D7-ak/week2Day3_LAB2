@@ -142,6 +142,48 @@ public class Main {
                 System.out.print(" "+ai);
             }
 
+///        5. Write a menu driven Java program with following option:
+        boolean exit_Q5 = true;
+        ArrayList<Integer> arr_Q5 = new ArrayList<>();
+        while (exit_Q5) {
+            System.out.println("1 to add new elements to the array : ");
+            System.out.println("2 to display all the elements ");
+            System.out.println("3 to search for an element ");
+            System.out.println("4 to sort the array ");
+            System.out.println("5 to Exit");
+            int choise_Q5 = sc.nextInt();
+
+            switch (choise_Q5) {
+                case 1:
+                    System.out.println("enter the counter :");
+                    int counter_Q5 = sc.nextInt();
+                    for (int i = 0; i < counter_Q5; i++) {
+                        System.out.println("please enter a number :" );
+                        int add = sc.nextInt();
+                        arr_Q5.add(add);
+                    }
+                    break;
+                case 2:
+                    System.out.println(arr_Q5);
+                    break;
+                case 3:
+                    System.out.println("enter the Index u want to search :");
+                    int search_Q5 = sc.nextInt();
+                    if (arr_Q5.isEmpty()) {
+                        System.out.println("the array is empty");
+                    } else System.out.println(arr_Q5.get(search_Q5));
+                    break;
+                case 4:
+                    Collections.sort(arr_Q5);
+                    break;
+                case 5:
+                    exit_Q5=false;
+                    break;
+                default:
+                    System.out.println("Invalid input ");
+            }
+        }
+
 
 ///        Q6. Create a method that generates a random number within a given range. Allow the user to
 ///        specify the range and call the method to display random numbers.
